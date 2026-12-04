@@ -8,6 +8,7 @@
   - Valencia Portocarrero Dylan Enrique
   - Ruiz Hinestroza Paola Andrea
   - Celorio Garces David Ferney
+  - Jorge Adrian Díaz Rentería
 
 ## Script SQL de la entrega
 
